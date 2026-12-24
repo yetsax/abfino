@@ -1,12 +1,10 @@
-<div align="center">
-  <img src="assets/abfino-logo.png" alt="Abfino logo" width="150">
+# Abfino
 
-  # Abfino
+**Real-time bus departures for Paderborn. A five-digit code opens your stop directly.**
 
-  **Real-time public transport, simplified for Paderborn.**
+![Abfino: the start screen with favourite stops, and the map](assets/cover.jpg)
 
-  Mobile-first · Privacy-focused · Progressive Web App
-</div>
+> This repository is the project page. The source code is private.
 
 ## About the project
 
